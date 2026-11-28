@@ -4,3 +4,7 @@ dist/
 __pycache__/
 *.pyc
 *.pdb
+
+# Rebuild output and private binary inputs
+/build/modern/
+/installer/modern/assets/
