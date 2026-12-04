@@ -18,7 +18,6 @@ Steam판 **Sign: Broken Kether** 비공식 한국어 패치 저장소입니다.
 - `Sign_Broken_Kether_Korean_Patch_Manual_v1.0.1.zip`: 게임 실행 파일이 있는 폴더에 직접 복사
 - `SHA256SUMS.txt`: 배포 ZIP 무결성 확인용 체크섬
 
-
 ## 자동 설치
 
 0. 게임을 종료한 상태에서 진행해 주세요.
@@ -45,7 +44,7 @@ Steam판 **Sign: Broken Kether** 비공식 한국어 패치 저장소입니다.
 
 ### 스마트 앱 컨트롤 차단
 
-이 패치의 설치 EXE는 디지털 서명이 없어 Windows 스마트 앱 컨트롤에서 차단될 수 있습니다. 
+이 패치의 설치 EXE는 디지털 서명이 없어 Windows 스마트 앱 컨트롤에서 차단될 수 있습니다.
 **설치기만 차단되면 수동 설치판**을 이용하세요. 게임 실행 자체가 차단되면 수동판으로도 해결되지 않을 수 있습니다.
 
 스마트 앱 컨트롤이 차단 원인이라면 다음 경로에서 설정을 변경할 수 있습니다.
@@ -55,6 +54,7 @@ Steam판 **Sign: Broken Kether** 비공식 한국어 패치 저장소입니다.
 3. 설정 변경을 선택한 경우 **끄기**로 바꾼 뒤, 차단됐던 설치기 또는 게임을 다시 실행합니다.
 
 > 끄면 PC 전체의 앱 실행 보호 수준이 낮아집니다. 설정 화면의 재활성화 안내와 [Microsoft 공식 안내](https://support.microsoft.com/ko-kr/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions)를 확인하고 변경 여부를 판단하세요.
+>
 > 문제가 계속되면 [이슈](https://github.com/etashi04/Sign-Broken-Kether/issues)에 패치 버전, 오류 문구·파일명, 재현 방법과 화면 캡처를 남겨 주세요. 게임 내 문제는 장·장면과 앞뒤 대사도 적고, 사용자 이름과 개인 경로는 가려 주세요.
 
 ## 주의
